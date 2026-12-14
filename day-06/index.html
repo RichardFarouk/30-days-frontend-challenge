@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-06</title>
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" required>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            <label for="dob">Date of birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" required>
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other" required>
+            <label for="other">Other</label>
+            <br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <br>
+        </fieldset>
+        <fieldset>
+            <legend>Additional Information</legend>
+            <label for="course">Course:</label>
+            <select id="course" name="course" required>
+                <option value="">Select Course</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+            </select>
+            <br><br>
+            <label for="interest">Interests:</label>
+            <input type="checkbox" id="web_design" name="interest" value="web_design">
+            <label for="web_design">Web Design</label>
+            <input type="checkbox" id="frontend_dev" name="interest" value="frontend_dev">
+            <label for="frontend_dev">Frontend Development</label>
+            <input type="checkbox" id="backend_dev" name="interest" value="backend_dev">
+            <label for="backend_dev">Backend Development</label>
+            <br><br>
+            <label for="how_will">How will this course help you?</label><br><br>
+            <textarea id="how_will" name="how_will" rows="4" cols="50" required
+                placeholder="Input your response here"></textarea>
+            <br><br>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the terms and conditions</label><br><br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </fieldset>
+    </form>
+</body>
+
+</html>
