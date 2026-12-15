@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,66 @@
     <meta name="author" content="Sonoiki Farouk">
     <title>Contact</title>
 </head>
+
 <body>
-    
+    <header>
+        <nav>
+            <a href="../index.html">
+                <img src="../images/Ricsa Co..svg" alt="Company Logo" width="100px">
+            </a>
+        </nav>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../pages/education.html">Education</a>
+            <a href="../pages/contact.html">Contact</a>
+        </nav>
+        <nav>
+            <a href="#linkedin" target="_blank">LinkedIn</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>Let's Connect</h1>
+            <p>I'm always interested in connecting with developers, learning from others, discussing technology, and
+                exploring opportunities to work on interesting projects.</p>
+            <p>Feel free to send me a message.</p>
+            <form action="mailto:sonoiki21fa@gmail.com" method="post" enctype="text/plain">
+                <fieldset>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <label for="subject">Subject:</label><br>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="collaboration">Collaboration</option>
+                        <option value="job">Job Opportunity</option>
+                        <option value="project">Project Discussion</option>
+                        <option value="other">Other</option>
+                    </select><br><br>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+                    <button type="submit">Send Message</button>
+                </fieldset>
+
+            </form>
+        </section>
+        <section>
+            <h2>Other Ways to Reach Me</h2>
+            <h3>Email</h3>
+            <a href="mailto:sonoiki21fa@gmail.com">sonoiki21fa@gmail.com</a>
+            <h3>Phone</h3>
+            <a href="tel:+2349130880164">+234 913 0880 164</a>
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/sonoiki-farouk-7b2b2b2b/" target="_blank">LinkedIn Profile</a>
+            <h3>GitHub</h3>
+            <a href="https://github.com/RichardFarouk" target="_blank">GitHub Profile</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Ricsa Co. All rights reserved.</p>
+    </footer>
 </body>
+
 </html>
