@@ -1,0 +1,53 @@
+body {
+  background-color: #f4f7fb;
+  color: #1f2937;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+header, footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+p {
+  font-size: 16px;
+  color: #374151;
+}
+
+a {
+  color: #0b2a6b;
+}
+
+
+h1, h2, h3 {
+  color: #0b2a6b;
+}
+
+#main-title {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+.card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #e5e7eb;
+}
+
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+footer a {
+  text-decoration: none;
+  margin-right: 10px;
+}
