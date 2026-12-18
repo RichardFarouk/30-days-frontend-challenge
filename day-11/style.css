@@ -1,0 +1,21 @@
+body {
+    color: darkslategray;
+    font-family: Arial, sans-serif;
+    border: 2px solid black;
+}
+
+#title {
+    color: red;
+}
+
+.heading {
+    color: green;
+}
+
+h1 {
+    color: blue;
+}
+
+.heading {
+    color: teal;
+}
