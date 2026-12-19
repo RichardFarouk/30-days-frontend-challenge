@@ -1,80 +1,77 @@
 body {
-  background-color: #f4f7fb;
-  color: #1f2937;
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-  margin: 0;
-  padding: 20px;
+    background-color: #f4f7fb;
+    color: #1f2937;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
 }
 
 header, footer {
-  display: flex;
-  justify-content: space-between;
+    display: flex;
+    justify-content: space-between;
 }
 
 p {
-  font-size: 16px;
-  color: #374151;
+    font-size: 16px;
+    color: #374151;
 }
 
 a {
-  color: #0b2a6b;
+    color: #0b2a6b;
 }
 
-
 h1, h2, h3 {
-  color: #0b2a6b;
+    color: #0b2a6b;
 }
 
 #main-title {
-  text-transform: uppercase;
-  letter-spacing: 1px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 .hero-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
 }
 
 .profile-info {
-  flex: 1;
+    flex: 1;
 }
 
 .profile-picture figure {
-  margin: 0;
-  text-align: center;
+    margin: 0;
+    text-align: center;
 }
 
 .profile-picture img {
-  border-radius: 50%;
-  display: block;
+    border-radius: 50%;
+    display: block;
 }
 
 .hero-buttons {
-  margin-top: 15px;
-  display: flex;
-  gap: 10px;
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
 }
-
 
 .card {
-  background-color: #ffffff;
-  border-radius: 8px;
-  padding: 20px;
-  margin-bottom: 20px;
-  border: 1px solid #e5e7eb;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #e5e7eb;
 }
 
-
 nav a {
-  text-decoration: none;
-  font-weight: bold;
-  margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 15px;
 }
 
 footer a {
-  text-decoration: none;
-  margin-right: 10px;
+    text-decoration: none;
+    margin-right: 10px;
 }
