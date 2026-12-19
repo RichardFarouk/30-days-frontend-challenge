@@ -1,12 +1,26 @@
+* { 
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
 body {
-  background-color: #FBFBFD;
+  background-color:  #f4f3fc;
   font-family: "Inter", sans-serif;
   color: rgb(26, 26, 46);
   line-height: 1.6;
   font-size: 1rem;
+  font-weight: 400;
   margin: 0;
-  
 }
+main { 
+  display:grid; 
+  gap:18px; 
+  padding-block:28px 34px;
+ }
 
 h1, h2, h3 {
   font-family: "Montserrat", sans-serif;
@@ -16,12 +30,19 @@ h1, h2, h3 {
 
 h1 {
   font-size: 2.5rem;
-  letter-spacing: -0.2rem;
+  text-align: left;
+  letter-spacing: 0.05rem;
+}
+
+span{
+  color: #5b21f4;
 }
 
 h2 {
   font-size: 1.75rem;
-  letter-spacing: 0.03rem;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+  color: #686b8f;
 }
 
 header, footer {
@@ -44,32 +65,19 @@ header, footer {
 header a{
   color: white;
 }
-/**
-
-
-p {
-  font-size: 16px;
-  color: #374151;
-}
-
-a {
-  color: #0b2a6b;
-}
-
-
-
-
-#main-title {
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
 
 .hero-card {
+  background-image: linear-gradient(rgba(15, 16, 33, 0.8), rgba(15, 16, 33, 0.8)),
+                    url("../images/download.jfif");
+  background-size: cover;
+  background-position: center;
+  color: white;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 30px;
 }
+
 
 .profile-info {
   flex: 1;
@@ -91,8 +99,10 @@ a {
   gap: 10px;
 }
 
-
-
+p {
+   margin:0 0 16px; 
+   color: #eeeaff; 
+  }
 
 nav a {
   text-decoration: none;
@@ -105,16 +115,14 @@ footer a {
   margin-right: 10px;
 }
 
-
-
-.montserrat-<uniquifier> {
-  font-family: "Montserrat", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
+button { 
+  cursor:pointer; 
+  border:0; 
+  border-radius:999px; 
+  padding:12px 22px;  
+  font-weight:700; 
 }
 
-*/
 
 /*
 
