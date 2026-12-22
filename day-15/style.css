@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+  background-color:  #f4f3fc;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+  line-height: 1.6;
+  font-size: 1rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+a {
+    color: #000;
+    cursor: pointer;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    margin: 20px;
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+section {
+    position: relative;
+}
+
+.card ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+
+.services {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+
+.service-card, .card {
+    flex: 1 1 220px;
+    padding: 10px;
+    border: 1px solid #c5d0e3;
+    border-radius: 12px;
+    background-color: slategray;
+    position: relative;
+}
