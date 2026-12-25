@@ -4,20 +4,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hover, Transitions and CSS Variables">
+    <meta name="description" content="Portfolio and CV website of Farouk Sonoiki, Software Developer.">
     <meta name="author" content="Sonoiki Farouk">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/svg+xml" href="ricsa-co-favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
-    <title>Day-18</title>
+    <link rel="icon" type="image/svg+xml" href="images/ricsa-co-favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <title>Day 18</title>
 </head>
 
 <body>
+    <header class="navbar-container">
+        <nav class="navbar">
+            <a href="index.html">
+                <img src="images/ricsa-co-logo.svg" alt="Ricsa Co. Logo" width="100">
+            </a>
+        </nav>
+        <nav class="navbar">
+            <ul>
+                <li>
+                    <a href="#home">
+                        <img src="images/house-solid-full.svg" alt="home icon" width="20">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/education.html">
+                        <img src="images/book-solid-full.svg" alt="book icon" width="20">
+                        Education
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/contact.html">
+                        <img src="images/phone-solid-full.svg" alt="phone icon" width="20">
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="pages/gallery.html">
+                        <img src="images/image-solid-full.svg" alt="gallery icon" width="20">
+                        Gallery
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <nav class="navbar">
+            <ul>
+                <li>
+                    <a href="https://www.linkedin.com/in/farouk-sonoiki-45a945293/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
 
+    <main id="home" class=" container home">
+        <section class="card hero">
+            <div>
+                <h1>Hello, I'm <span>Farouk Sonoiki</span></h1>
+                <h2>Software Developer</h2>
+                <p>I'm a passionate software developer interested in building useful applications, solving real-world
+                    problems, and creating efficient software solutions. I enjoy learning new technologies, improving my
+                    programming skills, and turning ideas into working projects.</p>
+            </div>
+            <div>
+                <figure>
+                    <img class="profile-image" src="images/ricsa-co-profile-pic.jpg"
+                        alt="Profile Picture of Farouk Sonoiki" width="200" height="200">
+                    <figcaption>Farouk Sonoiki</figcaption>
+                </figure>
+                <a class="button" href="files/farouk-sonoiki-cv.pdf" download>Download CV</a>
+                <a class="button button-secondary" href="#skills">Explore My Skills</a>
+                <!--
+            <a href="files/farouk-sonoiki-cv.pdf" download>Download CV</a>
+            <a href="#projects">Explore My Projects</a>
+            -->
+            </div>
+        </section>
+        <section class="card" id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML &amp; CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>React</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+
+        </section>
+        <section class="card">
+            <h2>Introduction Video</h2>
+            <p>Here's a short introduction about me, my interest in software development, and what I'm currently
+                working
+                towards.</p>
+            <iframe loading="lazy" src="https://www.youtube.com/embed/2M66pchjzDw"
+                title="What DOES a SOFTWARE DEVELOPER actually do? Day in The Life Of A Software Developer!"
+                style="border: 0;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        </section>
+
+
+        <section class="card">
+            <h2>My Goals</h2>
+            <ol>
+                <li>Become a highly skilled software developer.</li>
+                <li>Build useful applications that solve real-world problems.</li>
+                <li>Improve my problem-solving and programming abilities.</li>
+                <li>Contribute to meaningful software projects.</li>
+                <li>Continue learning and exploring new technologies.</li>
+            </ol>
+
+        </section>
+    </main>
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Ricsa Co. All rights reserved.</p>
+        <nav>
+            <ul>
+                <li>
+                    <a href="https://github.com/RichardFarouk" target="_blank" rel="noopener noreferrer">
+                        <img src="images/github-brands-solid-full.svg" alt="GitHub Profile" width="30">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/in/farouk-sonoiki-45a945293/" target="_blank"
+                        rel="noopener noreferrer">
+                        <img src="images/linkedin-brands-solid-full.svg" alt="LinkedIn Profile" width="30">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://x.com/Ricsa001" target="_blank" rel="noopener noreferrer">
+                        <img src="images/x-twitter-brands-solid-full.svg" alt="X (Twitter) Profile" width="30">
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </footer>
 </body>
 
 </html>
