@@ -1,11 +1,14 @@
+:root {
+    --primary: #fff;
+    --darkslate: darkslateblue;
+    --accent: cadetblue;
+    --text: #202124;
+}
+
 *,
 *::before,
 *::after {
     box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-html {
     scroll-behavior: smooth;
 }
 
@@ -15,8 +18,8 @@ body {
     font-weight: 400;
     font-size: 1rem;
     line-height: 1.6;
-    color: #202124;
-    background: #fff;
+    color: var(--text);
+    background: var(--primary);
 }
 
 img {
@@ -62,7 +65,7 @@ a {
 
 .navbar ul a:hover,
 .navbar ul a:focus-visible {
-    color: cadetblue;
+    color: var(--accent);
 }
 
 .home {
@@ -115,21 +118,21 @@ figcaption {
 
 
 span {
-    color: cadetblue;
+    color: var(--accent);
 }
 
 h2 {
-    color: darkslateblue;
+    color:var(--darkslate) ;
 }
 
 .button {
     display: inline-block;
     margin: 0.35rem 0.35rem 0.35rem 0;
     padding: 0.7rem 1rem;
-    border: 1px solid darkslateblue;
+    border: 1px solid var(--darkslate);
     border-radius: 0.4rem;
-    background: darkslateblue;
-    color: #fff;
+    background: var(--darkslate);
+    color: var(--primary);
     text-decoration: none;
     text-align: center;
 }
@@ -137,11 +140,12 @@ h2 {
 .button:hover,
 .button:focus-visible {
     opacity: 0.88;
+    
 }
 
 .button-secondary {
     background: transparent;
-    color: darkslateblue;
+    color: var(--darkslate);
 }
 
 
@@ -320,7 +324,7 @@ td {
 
 th {
     background: #f2f3f7;
-    color: 29264f;
+    color: #29264f;
 }
 
 .education-section>ul {
@@ -345,7 +349,7 @@ th {
 .contact-form legend {
     padding-inline: 0.4rem;
     font-weight: 700;
-    color: darkslateblue;
+    color: var(--darkslate);
 }
 
 .contact-form fieldset>div {
@@ -366,8 +370,8 @@ th {
     padding: 0.75rem;
     border: 1px solid #c9c9d1;
     border-radius: 0.4rem;
-    background: #fff;
-    color: #202124;
+    background: var(--primary);
+    color: var(--text);
     font: inherit;
 }
 
@@ -379,23 +383,23 @@ th {
 .contact-form input:focus,
 .contact-form select:focus,
 .contact-form textarea:focus {
-    outline: 2px solid cadetblue;
+    outline: 2px solid var(--accent);
     outline-offset: 2px;
 }
 
 .contact-form button {
     padding: 0.7rem 1rem;
-    border: 1px solid darkslateblue;
+    border: 1px solid var(--darkslate);
     border-radius: 0.4rem;
-    background: darkslateblue;
-    color: #fff;
+    background: var(--darkslate);
+    color: var(--primary);
     font: inherit;
     cursor: pointer;
 }
 
 .contact-form button[type="reset"] {
     background: transparent;
-    color: darkslateblue;
+    color: var(--darkslate);
 }
 
 .contact-details {
@@ -444,7 +448,7 @@ th {
     overflow: hidden;
     border: 1px solid #ddd;
     border-radius: 0.75rem;
-    background: #fff;
+    background: var(--primary);
 }
 
 .gallery-item img {
