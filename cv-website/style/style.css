@@ -1,3 +1,19 @@
+:root {
+    --primary: #fff;
+    --primary-hover: #f4f5f8;
+    --bg: #fff;
+    --surface: #fff;
+    --darkslate: darkslateblue;
+    --darkslate-hover: #352d6b;
+    --accent: cadetblue;
+    --text: #202124;
+    --border: #ddd;
+    --border-subtle: #e5e5e5;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-hover: 0 12px 24px rgba(0, 0, 0, 0.12);
+    --font-sans: 'Montserrat', sans-serif;
+}
+
 *,
 *::before,
 *::after {
@@ -5,18 +21,14 @@
     scroll-behavior: smooth;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
     margin: 0;
-    font-family: 'Montserrat', sans-serif;
+    font-family: var(--font-sans);
     font-weight: 400;
     font-size: 1rem;
     line-height: 1.6;
-    color: #202124;
-    background: #fff;
+    color: var(--text);
+    background: var(--bg);
 }
 
 img {
@@ -60,10 +72,21 @@ a {
     text-decoration: none;
 }
 
-.navbar ul a:hover,
-.navbar ul a:focus-visible {
-    color: cadetblue;
+.navbar ul a:hover {
+    color: var(--accent);
+    transform: translateY(-1px);
 }
+
+.navbar ul a:focus-visible {
+    color: var(--accent);
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.navbar ul a:active {
+    transform: translateY(0);
+}
+
 
 .home {
     display: grid;
@@ -75,10 +98,18 @@ a {
     min-width: 0;
     margin: 0;
     padding: 1.25rem;
-    border: 1px solid #ddd;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 0.75rem;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent);
+}
 
 .hero {
     display: grid;
@@ -115,33 +146,51 @@ figcaption {
 
 
 span {
-    color: cadetblue;
+    color: var(--accent);
 }
 
 h2 {
-    color: darkslateblue;
+    color: var(--darkslate);
 }
 
 .button {
     display: inline-block;
     margin: 0.35rem 0.35rem 0.35rem 0;
     padding: 0.7rem 1rem;
-    border: 1px solid darkslateblue;
+    border: 1px solid var(--darkslate);
     border-radius: 0.4rem;
-    background: darkslateblue;
-    color: #fff;
+    background: var(--darkslate);
+    color: var(--primary);
     text-decoration: none;
     text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.button:hover,
+.button:hover {
+    background: var(--darkslate-hover);
+    border-color: var(--darkslate-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.14);
+}
 .button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
     opacity: 0.88;
+}
+
+.button:active {
+    transform: translateY(0);
+    box-shadow: none;
 }
 
 .button-secondary {
     background: transparent;
-    color: darkslateblue;
+    color: var(--darkslate);
+}
+
+.button-secondary:hover {
+    background: var(--primary-hover);
+    color: var(--darkslate-hover);
 }
 
 
@@ -208,6 +257,18 @@ footer ul {
 
 footer a {
     display: inline-flex;
+    border-radius: 0.35rem;
+    transition: transform 0.25s ease, opacity 0.25s ease;;
+}
+
+footer a:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+footer a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
 }
 
 
@@ -314,7 +375,7 @@ caption {
 th,
 td {
     padding: 0.85rem;
-    border: 1px solid #ddd;
+    border: 1px solid var(--border);
     vertical-align: top;
 }
 
@@ -345,7 +406,7 @@ th {
 .contact-form legend {
     padding-inline: 0.4rem;
     font-weight: 700;
-    color: darkslateblue;
+    color: var(--darkslate);
 }
 
 .contact-form fieldset>div {
@@ -366,9 +427,10 @@ th {
     padding: 0.75rem;
     border: 1px solid #c9c9d1;
     border-radius: 0.4rem;
-    background: #fff;
-    color: #202124;
+    background: var(--primary);
+    color: var(--text);
     font: inherit;
+    transition: border-color 0.3s ease, box-shawow 0.25s ease;
 }
 
 .contact-form textarea {
@@ -376,26 +438,46 @@ th {
     resize: vertical;
 }
 
-.contact-form input:focus,
-.contact-form select:focus,
-.contact-form textarea:focus {
-    outline: 2px solid cadetblue;
+.contact-form input:focus-visible,
+.contact-form select:focus-visible,
+.contact-form textarea:focus-visible {
+    outline: 3px solid var(--accent);
     outline-offset: 2px;
+    border-color: var(--accent);
 }
 
 .contact-form button {
     padding: 0.7rem 1rem;
-    border: 1px solid darkslateblue;
+    border: 1px solid var(--darkslate);
     border-radius: 0.4rem;
-    background: darkslateblue;
-    color: #fff;
+    background: var(--darkslate);
+    color: var(--primary);
     font: inherit;
     cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: var(--darkslate-hover);
+    transform: translateY(-2px);
+}
+
+.contact-form button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.contact-form button:active {
+    transform: translateY(0);
 }
 
 .contact-form button[type="reset"] {
     background: transparent;
-    color: darkslateblue;
+    color: var(--darkslate);
+}
+
+.contact-form button[type="reset"]:hover {
+    background: var(--primary-hover);
 }
 
 .contact-details {
@@ -410,9 +492,18 @@ th {
 .contact-method {
     min-width: 0;
     padding: 0.9rem;
+    background: var(--surface);
     border: 1px solid #e1e1e6;
     border-radius: 0.5rem;
     overflow-wrap: anywhere;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.contact-method:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent);
 }
 
 .contact-method h3 {
@@ -442,9 +533,17 @@ th {
     margin: 0;
     padding: 0.65rem;
     overflow: hidden;
-    border: 1px solid #ddd;
+    border: 1px solid var(--border);
     border-radius: 0.75rem;
-    background: #fff;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent);
 }
 
 .gallery-item img {
@@ -463,7 +562,7 @@ th {
     justify-content: space-between;
     gap: 1rem;
     margin-top: 1.5rem;
-    border-top: 1px solid #e5e5e5;
+    border-top: 1px solid var(--border-subtle);
 }
 
 .site-footer>div a {
@@ -506,11 +605,11 @@ th {
     }
 
     .contact-details h2,
-    .contact-details > p {
+    .contact-details>p {
         grid-column: 1 / -1;
     }
 
     .gallery .cards {
-        grid-template-columns: repeat(3 minmax(0 ,ifr));
+        grid-template-columns: repeat(3 minmax(0, ifr));
     }
 }
