@@ -171,7 +171,7 @@ a {
 
 .nav-links a:hover,
 .nav-links a:focus-visible {
-  color: var(--primary);s
+  color: var(--primary);
 }
 
 @media (max-width: 768px) {}
