@@ -228,7 +228,7 @@ a {
   height: 100%;
 }
 
-.her ::after {
+.hero-visual::after {
   content: "";
   position: absolute;
   inset: 0;
