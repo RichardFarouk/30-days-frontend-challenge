@@ -1,5 +1,4 @@
 //Counter
-const counter = document.getElementById("counter");
 const displayText = document.getElementById("display");
 const addBtn = document.getElementById("add");
 const subtractBtn = document.getElementById("subtract");

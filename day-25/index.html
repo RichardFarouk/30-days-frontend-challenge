@@ -9,31 +9,38 @@
 </head>
 
 <body>
-    <div>
-        <h1 id="counter">Counter</h1>
-        <p id="display">0</p>
-        <button id="add">Add</button>
-        <button id="subtract">Subtract</button>
-        <button id="reset">Reset</button>
-    </div>
-    <div>
-        <h1>Greetings</h1>
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required placeholder="Enter name here">
-        <p id="display-text"></p>
-    </div>
-    <div>
-        <h1 id="signup-heading">Sign-Up</h1>
-        <form id="signup-form">
-            <label for="fullname">Name:</label>
-            <input type="text" id="fullname" name="fullname" required placeholder="Enter fullname here"><br><br>
-            <label for="email">Email:</label>
-            <input type="text" id="email" name="email" required placeholder="Enter your email here">
-            <button type="submit">Submit</button>
-        </form>
-        <p id="message"></p>
-    </div>
-
+    <main class="container">
+        <section class="card" id="counter">
+            <h1>Counter</h1>
+            <p id="display" class="counter-number">0</p>
+            <div class="button-group">
+                <button id="add" class="btn add-btn">Add</button>
+                <button id="subtract" class="btn subtract-btn">Subtract</button>
+                <button id="reset" class="btn reset-btn">Reset</button>
+            </div>
+        </section>
+        <section class="card">
+            <h1>Live Greeting</h1>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your name here" autocomplete="off">
+            <p id="display-text" class="greeting-text"></p>
+        </section>
+        <section class="card">
+            <h1>Sign-Up</h1>
+            <form id="signup-form">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" required placeholder="Enter fullname here">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="text" id="email" name="email" required placeholder="blank@example.com">
+                </div>
+                <button type="submit" class="btn submit-btn btn-full">Submit</button>
+            </form>
+            <p id="message"></p>
+        </section>
+    </main>
     <script src="js/script.js"></script>
 </body>
 
